@@ -1,0 +1,11 @@
+# Step 1: Initialize npm (if package.json does not exist)
+npm init -y
+
+# Step 2: Install Sass
+npm install sass
+
+# Alternatively, to install a specific version (latest stable as of now)
+npm install sass@1.92.1
+
+# Step 3: Verify Sass installation
+npx sass --version
